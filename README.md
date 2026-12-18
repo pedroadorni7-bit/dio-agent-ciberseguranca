@@ -35,7 +35,7 @@ Relatório em formato fixo, com impacto, probabilidade, severidade e forma de va
 
 ### Análise do app.py
 ![Relatório do SQL Injection](docs/evidencias/02-1-analise.png)
-![RElatorio do SQL Injection](docs/evidencias/02-2-analise.png)
+![Relatório do SQL Injection](docs/evidencias/02-2-analise.png)
 
 ### Validação da correção
 ![Testes após a correção](docs/evidencias/03-correcao.png)
