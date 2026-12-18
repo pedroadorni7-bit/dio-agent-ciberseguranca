@@ -31,7 +31,7 @@ Relatório em formato fixo, com impacto, probabilidade, severidade e forma de va
 ## Evidências
 
 ### Skills reconhecidas pelo agente
-![Agente listando as skills](docs/evidencias/01-skills.png)
+![Agente listando as skills](docs/evidencias/01-skill.png)
 
 ### Análise do app.py
 ![Relatório do SQL Injection](docs/evidencias/02-1-analise.png)
